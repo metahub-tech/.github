@@ -4,7 +4,7 @@
 
 <br/>
 
-# MetaHub · 元枢科技
+# MetaHub · 博川星图
 
 **Production-Ready Control Plane for AI Agent Orchestration**
 
