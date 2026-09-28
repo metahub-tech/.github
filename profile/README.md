@@ -1,10 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/metahub-tech/.github/main/assets/metahub-banner.png" alt="MetaHub" width="100%"/>
+<img width="2336" height="800" alt="logo_horizontal_cn_en_brand" src="https://github.com/user-attachments/assets/ef4d9f72-2186-4bd5-a68b-b22e19066201" />
+
 
 <br/>
-
-# MetaHub · 博川星图
 
 **Production-Ready Control Plane for AI Agent Orchestration**
 
